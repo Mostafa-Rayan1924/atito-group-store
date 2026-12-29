@@ -164,8 +164,9 @@ export default function ProductFormPage() {
 
   const submit = async () => {
     if (!validate()) return
-    const baseSlug = slugify(draft.name)
-    const duplicate = products.some((p) => p.slug === baseSlug && p.id !== id)
+    // Keep the existing URL when editing: only a new product gets a fresh slug.
+    const baseSlug = !isNew && existing?.slug ? existing.slug : slugify(draft.name)
+    const duplicate = !(!isNew && existing?.slug) && products.some((p) => p.slug === baseSlug && p.id !== id)
     const slug = duplicate ? `${baseSlug}-${Math.random().toString(36).slice(2, 5)}` : baseSlug
 
     const payload = {
