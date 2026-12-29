@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06101A"/><stop offset="1" stop-color="#0A2138"/>
+    </linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38B6FF"/><stop offset="1" stop-color="#0A63C4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity=".18" stroke="#38B6FF" stroke-width="1">
+    <path d="M0 120h1200M0 240h1200M0 360h1200M0 480h1200"/>
+    <path d="M150 0v630M400 0v630M650 0v630M900 0v630"/>
+  </g>
+  <text x="80" y="300" font-family="Cairo, sans-serif" font-size="96" font-weight="900" fill="#E8F1FB">أطيطو جروب</text>
+  <text x="80" y="380" font-family="Cairo, sans-serif" font-size="40" fill="url(#b)">أجهزة كهربائية · معدات · سكوترات</text>
+  <text x="80" y="470" font-family="Space Grotesk, sans-serif" font-size="30" fill="#8FA6BE">ATITO GROUP · For home appliances and motorcycles</text>
+</svg>
