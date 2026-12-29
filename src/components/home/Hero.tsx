@@ -45,7 +45,6 @@ function PowerCore() {
   const reduce = useReducedMotion()
   return (
     <div className="relative mx-auto aspect-square w-full min-w-0 max-w-[min(440px,100%)]">
-      {/* rings */}
       <div className="absolute inset-[6%] rounded-full border border-line" />
       <div className="absolute inset-[16%] rounded-full border border-dashed border-line opacity-70 animate-spin-slow" />
       <div className="absolute inset-[26%] rounded-full border border-line" />
@@ -57,25 +56,23 @@ function PowerCore() {
         <LogoMark className="h-14 w-14" />
       </div>
 
-      {/* orbiting nodes */}
       <div className={`absolute inset-0 ${reduce ? '' : 'animate-spin-slow'}`}>
         <span className="absolute left-1/2 top-[6%] h-2.5 w-2.5 -translate-x-1/2 rounded-full bg-brand-bright shadow-[0_0_18px_var(--brand-bright)]" />
         <span className="absolute bottom-[16%] right-[12%] h-2 w-2 rounded-full bg-accent shadow-[0_0_14px_var(--accent)]" />
       </div>
 
-      {/* floating product plates */}
       <motion.div
         initial={{ opacity: 0, y: 24 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.5, duration: 0.8 }}
-        className="absolute -right-1 top-0 w-[43%] rounded-2xl border border-line bg-elevated/90 p-1.5 shadow-2xl backdrop-blur"
+        className="absolute -right-1 top-0 w-[43%] overflow-hidden rounded-2xl border border-line bg-elevated/90 shadow-2xl backdrop-blur"
       >
-        <div className="overflow-hidden rounded-xl bg-canvas">
+        <div className="aspect-[4/3] overflow-hidden bg-canvas">
           <ProductArt kind="tv" />
         </div>
-        <div className="flex items-center justify-between gap-1 px-0.5 pt-1">
-          <span className="whitespace-nowrap text-[9px] font-bold text-muted">شاشات</span>
-          <span className="tnum whitespace-nowrap text-[9px] font-black text-ink">{formatPrice(11999)}</span>
+        <div className="flex items-center justify-between gap-1 px-2 py-1.5">
+          <span className="text-[9px] font-bold leading-none text-muted">شاشات</span>
+          <span className="tnum whitespace-nowrap text-[9.5px] font-black leading-none text-ink">{formatPrice(11999)}</span>
         </div>
       </motion.div>
 
@@ -83,14 +80,14 @@ function PowerCore() {
         initial={{ opacity: 0, y: 24 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.68, duration: 0.8 }}
-        className="absolute -left-1 top-[32%] w-[45%] rounded-2xl border border-line bg-elevated/90 p-1.5 shadow-2xl backdrop-blur"
+        className="absolute -left-1 top-[34%] w-[44%] overflow-hidden rounded-2xl border border-line bg-elevated/90 shadow-2xl backdrop-blur"
       >
-        <div className="overflow-hidden rounded-xl bg-canvas">
+        <div className="aspect-[4/3] overflow-hidden bg-canvas">
           <ProductArt kind="scooter" />
         </div>
-        <div className="flex items-center justify-between gap-1 px-0.5 pt-1">
-          <span className="whitespace-nowrap text-[9px] font-bold text-muted">سكوترات</span>
-          <span className="tnum whitespace-nowrap text-[9px] font-black text-ink">{formatPrice(24900)}</span>
+        <div className="flex items-center justify-between gap-1 px-2 py-1.5">
+          <span className="text-[9px] font-bold leading-none text-muted">سكوترات</span>
+          <span className="tnum whitespace-nowrap text-[9.5px] font-black leading-none text-ink">{formatPrice(24900)}</span>
         </div>
       </motion.div>
 
@@ -98,9 +95,9 @@ function PowerCore() {
         initial={{ opacity: 0, scale: 0.9 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ delay: 0.85, duration: 0.7 }}
-        className="absolute bottom-0 right-[16%] w-[38%] rounded-2xl border border-line bg-elevated/90 p-1.5 shadow-2xl backdrop-blur"
+        className="absolute bottom-0 right-[18%] w-[36%] overflow-hidden rounded-2xl border border-line bg-elevated/90 shadow-2xl backdrop-blur"
       >
-        <div className="overflow-hidden rounded-xl bg-canvas">
+        <div className="aspect-[4/3] overflow-hidden bg-canvas">
           <ProductArt kind="fridge" />
         </div>
       </motion.div>
@@ -109,7 +106,7 @@ function PowerCore() {
         initial={{ opacity: 0, x: -14 }}
         animate={{ opacity: 1, x: 0 }}
         transition={{ delay: 1, duration: 0.6 }}
-        className="absolute left-0 top-[4%] flex items-center gap-1.5 rounded-full border border-line bg-elevated/95 px-2.5 py-1.5 shadow-xl backdrop-blur"
+        className="absolute left-0 top-[3%] flex items-center gap-1.5 rounded-full border border-line bg-elevated/95 px-2.5 py-1.5 shadow-xl backdrop-blur"
       >
         <span className="grid h-6 w-6 place-items-center rounded-full bg-emerald-500/15 text-emerald-400">
           <ShieldCheck size={12} />
