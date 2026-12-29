@@ -20,7 +20,7 @@ const BRANDS = [
 export function BrandsMarquee() {
   return (
     <section className="border-y border-line bg-surface/30 py-5">
-      <div className="marquee-mask overflow-hidden">
+      <div className="marquee-mask w-full max-w-full overflow-hidden">
         <div className="marquee-track flex w-max items-center gap-10 px-6">
           {[...BRANDS, ...BRANDS].map((b, i) => (
             <span

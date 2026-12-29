@@ -49,11 +49,13 @@
 
   html {
     scroll-behavior: smooth;
+    overflow-x: clip;
   }
 
   body {
     @apply bg-canvas text-ink font-sans antialiased;
-    overflow-x: hidden;
+    max-width: 100%;
+    overflow-x: clip;
     transition: background-color 0.45s ease, color 0.35s ease;
   }
 

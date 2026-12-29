@@ -44,7 +44,7 @@ function CircuitBackdrop() {
 function PowerCore() {
   const reduce = useReducedMotion()
   return (
-    <div className="relative mx-auto aspect-square w-full max-w-[440px]">
+    <div className="relative mx-auto aspect-square w-full min-w-0 max-w-[min(440px,100%)]">
       {/* rings */}
       <div className="absolute inset-[6%] rounded-full border border-line" />
       <div className="absolute inset-[16%] rounded-full border border-dashed border-line opacity-70 animate-spin-slow" />
@@ -141,7 +141,7 @@ export function Hero() {
       <CircuitBackdrop />
 
       <div className="container-px relative grid items-center gap-10 pb-14 pt-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-6 lg:pb-20 lg:pt-16">
-        <div className="relative z-10">
+        <div className="relative z-10 min-w-0">
           <motion.div {...fade(0)} className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3.5 py-1.5 text-[11.5px] font-bold text-muted backdrop-blur">
             <Sparkles size={13} className="text-brand-bright" />
             {content.heroBadge}
@@ -200,7 +200,7 @@ export function Hero() {
           </motion.dl>
         </div>
 
-        <div className="relative z-10 lg:-mr-6">
+        <div className="relative z-10 min-w-0 lg:-mr-6">
           <PowerCore />
         </div>
       </div>
