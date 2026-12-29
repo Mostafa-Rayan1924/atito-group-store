@@ -13,7 +13,14 @@ export const productsService = {
         [p.name, p.brand, p.model ?? '', p.shortDescription].join(' ').toLowerCase().includes(q),
       )
     }
-    if (filters.categoryId) items = items.filter((p) => p.categoryId === filters.categoryId)
+    if (filters.categoryId) {
+      // Accept either the category id or its slug (the catalog links use slugs).
+      const match = mockDb
+        .getCategories()
+        .find((c) => c.id === filters.categoryId || c.slug === filters.categoryId)
+      const id = match?.id ?? filters.categoryId
+      items = items.filter((p) => p.categoryId === id)
+    }
     if (filters.brand) items = items.filter((p) => p.brand === filters.brand)
     if (filters.inStock) items = items.filter((p) => p.inStock)
     if (filters.onlyOffers) {
