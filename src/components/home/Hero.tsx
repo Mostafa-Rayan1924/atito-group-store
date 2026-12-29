@@ -67,12 +67,14 @@ function PowerCore() {
         transition={{ delay: 0.5, duration: 0.8 }}
         className="absolute -right-1 top-0 w-[43%] overflow-hidden rounded-2xl border border-line bg-elevated/90 shadow-2xl backdrop-blur"
       >
-        <div className="aspect-[4/3] overflow-hidden bg-canvas">
+        <div className="relative aspect-[4/3] overflow-hidden bg-canvas">
           <ProductArt kind="tv" />
-        </div>
-        <div className="flex items-center justify-between gap-1 px-2 py-1.5">
-          <span className="text-[9px] font-bold leading-none text-muted">شاشات</span>
-          <span className="tnum whitespace-nowrap text-[9.5px] font-black leading-none text-ink">{formatPrice(11999)}</span>
+          <span className="absolute right-1.5 top-1.5 rounded-full bg-canvas/75 px-1.5 py-0.5 text-[8.5px] font-bold leading-none text-muted backdrop-blur">
+            شاشات
+          </span>
+          <span className="tnum absolute bottom-1.5 left-1.5 rounded-full bg-canvas/85 px-2 py-0.5 text-[9px] font-black leading-none text-ink backdrop-blur">
+            {formatPrice(11999)}
+          </span>
         </div>
       </motion.div>
 
@@ -82,12 +84,14 @@ function PowerCore() {
         transition={{ delay: 0.68, duration: 0.8 }}
         className="absolute -left-1 top-[34%] w-[44%] overflow-hidden rounded-2xl border border-line bg-elevated/90 shadow-2xl backdrop-blur"
       >
-        <div className="aspect-[4/3] overflow-hidden bg-canvas">
+        <div className="relative aspect-[4/3] overflow-hidden bg-canvas">
           <ProductArt kind="scooter" />
-        </div>
-        <div className="flex items-center justify-between gap-1 px-2 py-1.5">
-          <span className="text-[9px] font-bold leading-none text-muted">سكوترات</span>
-          <span className="tnum whitespace-nowrap text-[9.5px] font-black leading-none text-ink">{formatPrice(24900)}</span>
+          <span className="absolute right-1.5 top-1.5 rounded-full bg-canvas/75 px-1.5 py-0.5 text-[8.5px] font-bold leading-none text-muted backdrop-blur">
+            سكوترات
+          </span>
+          <span className="tnum absolute bottom-1.5 left-1.5 rounded-full bg-canvas/85 px-2 py-0.5 text-[9px] font-black leading-none text-ink backdrop-blur">
+            {formatPrice(24900)}
+          </span>
         </div>
       </motion.div>
 
