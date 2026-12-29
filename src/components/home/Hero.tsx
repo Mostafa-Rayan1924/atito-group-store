@@ -69,10 +69,10 @@ function PowerCore() {
       >
         <div className="relative aspect-[4/3] overflow-hidden bg-canvas">
           <ProductArt kind="tv" />
-          <span className="absolute right-1.5 top-1.5 rounded-full bg-canvas/75 px-1.5 py-0.5 text-[8.5px] font-bold leading-none text-muted backdrop-blur">
+          <span className="absolute right-2 top-2 rounded-full bg-canvas/75 px-2 py-0.5 text-[8.5px] font-bold leading-tight text-muted backdrop-blur">
             شاشات
           </span>
-          <span className="tnum absolute bottom-1.5 left-1.5 rounded-full bg-canvas/85 px-2 py-0.5 text-[9px] font-black leading-none text-ink backdrop-blur">
+          <span className="tnum absolute bottom-2 left-2 rounded-full bg-canvas/90 px-2.5 py-1 text-[9.5px] font-black leading-tight text-ink backdrop-blur">
             {formatPrice(11999)}
           </span>
         </div>
@@ -86,10 +86,10 @@ function PowerCore() {
       >
         <div className="relative aspect-[4/3] overflow-hidden bg-canvas">
           <ProductArt kind="scooter" />
-          <span className="absolute right-1.5 top-1.5 rounded-full bg-canvas/75 px-1.5 py-0.5 text-[8.5px] font-bold leading-none text-muted backdrop-blur">
+          <span className="absolute right-2 top-2 rounded-full bg-canvas/75 px-2 py-0.5 text-[8.5px] font-bold leading-tight text-muted backdrop-blur">
             سكوترات
           </span>
-          <span className="tnum absolute bottom-1.5 left-1.5 rounded-full bg-canvas/85 px-2 py-0.5 text-[9px] font-black leading-none text-ink backdrop-blur">
+          <span className="tnum absolute bottom-2 left-2 rounded-full bg-canvas/90 px-2.5 py-1 text-[9.5px] font-black leading-tight text-ink backdrop-blur">
             {formatPrice(24900)}
           </span>
         </div>
