@@ -71,7 +71,7 @@ export default function SettingsPage() {
               <div>
                 <label className="label">رقم واتساب الطلبات</label>
                 <input className="field tnum" dir="ltr" value={form.whatsapp} onChange={(e) => set('whatsapp', e.target.value)} />
-                <p className="mt-1 text-[10.5px] text-amber-500">افتراضيًا 01022074780 — عدّله لو رقم الطلبات مختلف.</p>
+                <p className="mt-1 text-[10.5px] text-amber-500">افتراضيًا 01156581025 — عدّله لو رقم الطلبات مختلف.</p>
               </div>
               <div>
                 <label className="label">أرقام التليفون (بفاصلة)</label>

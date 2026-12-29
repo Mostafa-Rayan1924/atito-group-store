@@ -6,6 +6,9 @@ import { seedCategories, seedHomeContent, seedOffers, seedOrders, seedProducts, 
  * the dashboard read the same source. Swapping to a real backend only means
  * replacing the service implementations in src/services/*.service.ts.
  */
+const DB_VERSION = 2
+const VERSION_KEY = 'atito-db-version'
+
 const KEYS = {
   products: 'atito-db-products',
   categories: 'atito-db-categories',
@@ -36,6 +39,34 @@ function write<T>(key: Key, value: T): T {
   return value
 }
 
+/**
+ * Bumped when the seeded defaults change, so a browser that already has data
+ * picks the new defaults up instead of keeping stale ones forever.
+ * v2: the orders WhatsApp line moved from 01022074780 to 01156581025.
+ */
+function migrate() {
+  let stored = 0
+  try {
+    stored = Number(localStorage.getItem(VERSION_KEY) ?? 0)
+  } catch {
+    return
+  }
+  if (stored >= DB_VERSION) return
+
+  if (stored < 2) {
+    const settings = read<StoreSettings>('settings', seedSettings)
+    if (settings.whatsapp === '01022074780') {
+      write('settings', { ...settings, whatsapp: seedSettings.whatsapp })
+    }
+  }
+
+  try {
+    localStorage.setItem(VERSION_KEY, String(DB_VERSION))
+  } catch {
+    /* ignore storage errors */
+  }
+}
+
 export const mockDb = {
   getProducts: () => read<Product[]>('products', seedProducts),
   setProducts: (v: Product[]) => write('products', v),
@@ -51,6 +82,7 @@ export const mockDb = {
   setContent: (v: HomeContent) => write('content', v),
   reset: () => {
     Object.values(KEYS).forEach((k) => localStorage.removeItem(k))
+    localStorage.removeItem(VERSION_KEY)
   },
 }
 
@@ -58,3 +90,5 @@ export const latency = (ms = 260) => new Promise<void>((resolve) => setTimeout(r
 
 export const uid = (prefix: string) =>
   `${prefix}-${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`
+
+migrate()

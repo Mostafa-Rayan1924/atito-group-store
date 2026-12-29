@@ -1375,7 +1375,7 @@ export const seedSettings: StoreSettings = {
   name: 'أطيطو جروب',
   latinName: 'ATITO Group',
   tagline: 'For home appliances and motorcycles',
-  whatsapp: '01022074780',
+  whatsapp: '01156581025',
   phones: ['01022074780', '01212658094', '01271474579'],
   address: 'الإسماعيلية، شارع الجمهورية — أمام موقف المدينة',
   mapsUrl: 'https://goo.gl/maps/bkshuDVxNNsusVhG8',
