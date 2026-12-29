@@ -6,7 +6,6 @@ import { LogoMark } from '@/components/brand/Logo'
 import { ElectricIcon } from '@/components/icons/ElectricIcon'
 import { useHomeContent, useSettings } from '@/hooks/queries'
 import { whatsappUrl } from '@/lib/whatsapp'
-import { formatPrice } from '@/lib/format'
 
 function CircuitBackdrop() {
   return (
@@ -72,9 +71,6 @@ function PowerCore() {
           <span className="absolute right-2 top-2 rounded-full bg-canvas/75 px-2 py-0.5 text-[8.5px] font-bold leading-tight text-muted backdrop-blur">
             شاشات
           </span>
-          <span className="tnum absolute bottom-2 left-2 rounded-full bg-canvas/90 px-2.5 py-1 text-[9.5px] font-black leading-tight text-ink backdrop-blur">
-            {formatPrice(11999)}
-          </span>
         </div>
       </motion.div>
 
@@ -88,9 +84,6 @@ function PowerCore() {
           <ProductArt kind="scooter" />
           <span className="absolute right-2 top-2 rounded-full bg-canvas/75 px-2 py-0.5 text-[8.5px] font-bold leading-tight text-muted backdrop-blur">
             سكوترات
-          </span>
-          <span className="tnum absolute bottom-2 left-2 rounded-full bg-canvas/90 px-2.5 py-1 text-[9.5px] font-black leading-tight text-ink backdrop-blur">
-            {formatPrice(24900)}
           </span>
         </div>
       </motion.div>
