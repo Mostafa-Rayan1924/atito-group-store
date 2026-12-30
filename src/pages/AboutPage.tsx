@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { ArrowLeft, MapPin, ShieldCheck, Sparkles, Truck } from 'lucide-react'
+import { ArrowLeft, MapPin, Phone, ShieldCheck, Sparkles, Truck } from 'lucide-react'
 import { useSettings } from '@/hooks/queries'
 import { useSeo } from '@/hooks/useSeo'
 import { ProductArt } from '@/components/brand/ProductArt'
@@ -32,6 +32,16 @@ export default function AboutPage() {
             <a href={settings?.mapsUrl} target="_blank" rel="noreferrer" className="btn-ghost h-11 px-5 text-[13.5px]">
               <MapPin size={15} /> موقع المحل
             </a>
+          </div>
+          <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-[12.5px] text-muted">
+            <span className="inline-flex items-center gap-1.5 font-bold text-ink">
+              <Phone size={14} className="text-brand-bright" /> كلمنا:
+            </span>
+            {settings?.phones?.map((p) => (
+              <a key={p} href={`tel:${p}`} className="tnum font-latin font-bold text-brand-bright hover:underline">
+                {p}
+              </a>
+            ))}
           </div>
         </div>
 
