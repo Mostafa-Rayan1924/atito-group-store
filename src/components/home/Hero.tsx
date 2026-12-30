@@ -44,6 +44,7 @@ function HeroCard({
   label,
   delay,
   floatDelay = 0,
+  ringDelay = 0,
   className,
   scaleIn = false,
 }: {
@@ -52,6 +53,7 @@ function HeroCard({
   label: string
   delay: number
   floatDelay?: number
+  ringDelay?: number
   className?: string
   scaleIn?: boolean
 }) {
@@ -70,8 +72,13 @@ function HeroCard({
             className="pointer-events-none absolute -inset-4 rounded-[26px] opacity-90 blur-xl"
             style={{ background: 'radial-gradient(circle at 50% 50%, var(--glow), transparent 72%)' }}
           />
-          <figure className="relative rounded-[18px] bg-[linear-gradient(140deg,#9fe4ff_0%,#38b6ff_28%,#1f6fd6_58%,#9fe4ff_100%)] p-[2px] shadow-[0_0_26px_-2px_rgba(56,182,255,.6),0_22px_60px_-26px_var(--glow)]">
-            <div className="relative overflow-hidden rounded-[16px] bg-[#03070d]">
+          <figure className="relative overflow-hidden rounded-[18px] bg-[#08192b] shadow-[0_0_26px_-2px_rgba(56,182,255,.55),0_22px_60px_-26px_var(--glow)]">
+            <span
+              aria-hidden="true"
+              className="hero-ring pointer-events-none absolute left-1/2 top-1/2 aspect-square w-[230%] -translate-x-1/2 -translate-y-1/2"
+              style={{ animationDelay: `${ringDelay}s` }}
+            />
+            <div className="relative m-[2px] overflow-hidden rounded-[16px] bg-[#03070d]">
               <img
                 src={src}
                 alt={alt}
@@ -79,9 +86,8 @@ function HeroCard({
                 className="aspect-[4/3] w-full scale-[1.02] object-cover transition-transform duration-700 hover:scale-[1.08]"
               />
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#02070e]/85 via-[#02070e]/10 to-transparent" />
-              <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(135deg,rgba(56,182,255,.28),transparent_45%,rgba(56,182,255,.22))] mix-blend-soft-light" />
-              <div className="pointer-events-none absolute inset-0 rounded-[16px] ring-1 ring-inset ring-white/25" />
-              <div className="pointer-events-none absolute inset-x-5 top-0 h-px bg-gradient-to-r from-transparent via-white/85 to-transparent" />
+              <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(135deg,rgba(56,182,255,.22),transparent_45%,rgba(56,182,255,.18))] mix-blend-soft-light" />
+              <div className="pointer-events-none absolute inset-0 rounded-[16px] ring-1 ring-inset ring-white/20" />
               <span className="absolute bottom-2 right-2 rounded-full border border-brand-bright/40 bg-[#02070e]/75 px-2 py-0.5 text-[8.5px] font-bold leading-tight text-white/90 shadow-[0_0_12px_-2px_rgba(56,182,255,.7)] backdrop-blur">
                 {label}
               </span>
@@ -116,6 +122,7 @@ function PowerCore() {
       <HeroCard
         delay={0.5}
         floatDelay={0}
+        ringDelay={0}
         className="absolute -right-1 top-0 w-[43%]"
         src="/products/hero-tv.jpg"
         alt="شاشة سمارت 4K"
@@ -125,6 +132,7 @@ function PowerCore() {
       <HeroCard
         delay={0.68}
         floatDelay={1.2}
+        ringDelay={-2.5}
         className="absolute -left-1 top-[34%] w-[44%]"
         src="/products/hero-scooter.jpg"
         alt="سكوتر كهربائي"
@@ -134,6 +142,7 @@ function PowerCore() {
       <HeroCard
         delay={0.85}
         floatDelay={2.4}
+        ringDelay={-5}
         className="absolute bottom-0 right-[18%] w-[36%]"
         src="/products/hero-fridge.jpg"
         alt="ثلاجة إنفرتر"

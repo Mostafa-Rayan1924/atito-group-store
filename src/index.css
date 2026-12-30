@@ -341,3 +341,47 @@
     stroke-dasharray: none;
   }
 }
+
+/* Hero card neon sweep: a single accent-coloured light arc travelling around the
+   rounded border. Rotated with the `rotate` property so the centring transform
+   stays intact, and held still for visitors who ask for reduced motion. */
+.hero-ring {
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg 38deg,
+    rgba(56, 182, 255, 0.18) 62deg,
+    rgba(56, 182, 255, 0.9) 94deg,
+    #c2efff 106deg,
+    rgba(56, 182, 255, 0.9) 118deg,
+    rgba(56, 182, 255, 0.18) 148deg,
+    transparent 172deg 216deg,
+    rgba(56, 182, 255, 0.14) 240deg,
+    rgba(56, 182, 255, 0.55) 266deg,
+    rgba(56, 182, 255, 0.14) 288deg,
+    transparent 314deg 360deg
+  );
+  animation: hero-ring-sweep 7.5s linear infinite;
+  will-change: rotate;
+}
+@keyframes hero-ring-sweep {
+  from {
+    rotate: 0deg;
+  }
+  to {
+    rotate: 360deg;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-ring {
+    animation: none;
+    background: conic-gradient(
+      from 0deg,
+      rgba(56, 182, 255, 0.35) 0deg,
+      #9fe4ff 58deg,
+      rgba(56, 182, 255, 0.35) 128deg,
+      rgba(56, 182, 255, 0.35) 230deg,
+      #9fe4ff 300deg,
+      rgba(56, 182, 255, 0.35) 360deg
+    );
+  }
+}
