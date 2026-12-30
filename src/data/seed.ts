@@ -125,7 +125,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-tv',
     price: 24999,
     compareAtPrice: 28500,
-    images: [],
+    images: ['/products/smart_tv_2.jpg'],
     art: 'tv',
     shortDescription: 'شاشة سمارت 4K بدقة Crystal Processor وريموت ذكي.',
     description:
@@ -161,7 +161,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-tv',
     price: 89999,
     compareAtPrice: 96999,
-    images: [],
+    images: ['/products/smart_tv_2.jpg', '/products/smart_tv_0.jpg'],
     art: 'tv',
     shortDescription: 'OLED بمعدل تحديث 120Hz ومعالج α9 للصورة السينمائية.',
     description:
@@ -196,7 +196,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-tv',
     price: 11999,
     compareAtPrice: null,
-    images: [],
+    images: ['/products/smart_tv_0.jpg'],
     art: 'tv',
     shortDescription: 'شاشة FHD بنظام أندرويد TV وواي فاي مدمج.',
     description:
@@ -230,7 +230,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-tv',
     price: 54900,
     compareAtPrice: 59900,
-    images: [],
+    images: ['/products/smart_tv_2.jpg'],
     art: 'tv',
     shortDescription: 'مقاس سينمائي 75 بوصة بتقنية ULED وDolby Vision.',
     description:
@@ -264,7 +264,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-fridge',
     price: 32500,
     compareAtPrice: 35900,
-    images: [],
+    images: ['/products/refrigerator_0.jpg'],
     art: 'fridge',
     shortDescription: 'ثلاجة نوفروست 18 قدم بموزع مياه وتقنية Digital Inverter.',
     description:
@@ -298,7 +298,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-fridge',
     price: 41500,
     compareAtPrice: null,
-    images: [],
+    images: ['/products/refrigerator_0.jpg', '/products/refrigerator_1.jpg'],
     art: 'fridge',
     shortDescription: 'سعة كبيرة 20 قدم بضاغط إنفرتر وموفر طاقة.',
     description:
@@ -331,7 +331,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-fridge',
     price: 26900,
     compareAtPrice: 28900,
-    images: [],
+    images: ['/products/refrigerator_1.jpg'],
     art: 'fridge',
     shortDescription: 'ثلاجة مصرية 16 قدم بضمان محلي وخدمة صيانة سريعة.',
     description:
@@ -363,7 +363,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-fridge',
     price: 21900,
     compareAtPrice: null,
-    images: [],
+    images: ['/products/refrigerator_1.jpg'],
     art: 'fridge',
     shortDescription: 'ديب فريزر 300 لتر بسلة سلكية وقفل أمان.',
     description:
@@ -394,7 +394,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-washer',
     price: 22900,
     compareAtPrice: 24900,
-    images: [],
+    images: ['/products/washing_machine_1.jpg'],
     art: 'washer',
     shortDescription: 'غسالة 9 كيلو بموتور إنفرتر وتقنية AI DD للتعرف على الأقمشة.',
     description:
@@ -427,7 +427,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-washer',
     price: 19500,
     compareAtPrice: null,
-    images: [],
+    images: ['/products/washing_machine_0.jpg'],
     art: 'washer',
     shortDescription: 'غسالة 8 كيلو بتقنية EcoBubble لغسيل بارد فعّال.',
     description:
@@ -460,7 +460,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-washer',
     price: 13900,
     compareAtPrice: 15200,
-    images: [],
+    images: ['/products/washing_machine_1.jpg'],
     art: 'washer',
     shortDescription: 'غسالة 7 كيلو اقتصادية ببرامج سريعة.',
     description:
@@ -492,7 +492,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-washer',
     price: 27400,
     compareAtPrice: null,
-    images: [],
+    images: ['/products/washing_machine_0.jpg'],
     art: 'washer',
     shortDescription: 'غسالة ونشاف 10 كيلو في جهاز واحد.',
     description:
@@ -524,7 +524,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-ac',
     price: 27900,
     compareAtPrice: 29900,
-    images: [],
+    images: ['/products/air_conditioner_1.jpg'],
     art: 'ac',
     shortDescription: 'تكييف 1.5 حصان بارد فقط وفلتر مضاد للبكتيريا.',
     description:
@@ -556,7 +556,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-ac',
     price: 42900,
     compareAtPrice: null,
-    images: [],
+    images: ['/products/air_conditioner_1.jpg', '/products/air_conditioner_0.jpg'],
     art: 'ac',
     shortDescription: 'تكييف إنفرتر 2.25 حصان بتبريد وتسخين وواي فاي.',
     description:
@@ -588,7 +588,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-ac',
     price: 29500,
     compareAtPrice: 31500,
-    images: [],
+    images: ['/products/air_conditioner_0.jpg'],
     art: 'ac',
     shortDescription: 'إنفرتر موفر للطاقة بشاشة مخفية وريموت ذكي.',
     description:
@@ -619,7 +619,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-kitchen',
     price: 6900,
     compareAtPrice: 7400,
-    images: [],
+    images: ['/products/microwave_oven_0.jpg'],
     art: 'kitchen',
     shortDescription: 'ميكروويف 30 لتر بشواية و5 مستويات قدرة.',
     description:
@@ -651,7 +651,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-kitchen',
     price: 7200,
     compareAtPrice: 8100,
-    images: [],
+    images: ['/products/air_fryer_0.jpg'],
     art: 'kitchen',
     shortDescription: 'قلاية هوائية 6.2 لتر بتقنية Rapid Air.',
     description:
@@ -682,7 +682,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-kitchen',
     price: 8400,
     compareAtPrice: null,
-    images: [],
+    images: ['/products/food_processor_0.jpg'],
     art: 'kitchen',
     shortDescription: 'محضرة طعام متعددة الاستخدامات بـ 8 ملحقات.',
     description:
@@ -713,7 +713,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-tools',
     price: 9800,
     compareAtPrice: 10500,
-    images: [],
+    images: ['/products/power_drill_0.jpg'],
     art: 'tool',
     shortDescription: 'دريل شاكوش لاسلكي بعزم 65 نيوتن و2 بطارية.',
     description:
@@ -746,7 +746,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-tools',
     price: 5400,
     compareAtPrice: null,
-    images: [],
+    images: ['/products/angle_grinder_2.jpg'],
     art: 'tool',
     shortDescription: 'صاروخ 720 وات بسرعة 11000 لفة وحماية ضد الأتربة.',
     description:
@@ -779,7 +779,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-tools',
     price: 4200,
     compareAtPrice: 4800,
-    images: [],
+    images: ['/products/angle_grinder_0.jpg'],
     art: 'tool',
     shortDescription: 'طقم مفكات ولقم ومفاتيح في شنطة مرتبة.',
     description:
@@ -810,7 +810,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-machines',
     price: 8900,
     compareAtPrice: 9600,
-    images: [],
+    images: ['/products/welding_machine_2.jpg'],
     art: 'machine',
     shortDescription: 'ماكينة لحام إنفرتر 200 أمبير بمروحة تبريد قوية.',
     description:
@@ -843,7 +843,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-machines',
     price: 12500,
     compareAtPrice: null,
-    images: [],
+    images: ['/products/air_compressor_0.jpg'],
     art: 'machine',
     shortDescription: 'كمبروسر 50 لتر بقدرة 2 حصان وخزان أفقي.',
     description:
@@ -875,7 +875,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-machines',
     price: 7400,
     compareAtPrice: 7900,
-    images: [],
+    images: ['/products/welding_machine_1.jpg'],
     art: 'machine',
     shortDescription: 'ماكينة قص رخام 1300 وات بعمق قص 40 مم.',
     description:
@@ -908,7 +908,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-scooters',
     price: 24900,
     compareAtPrice: 26900,
-    images: [],
+    images: ['/products/electric_scooter_1.jpg'],
     art: 'scooter',
     shortDescription: 'سكوتر 600 وات بمدى 55 كم وسرعة 25 كم/س.',
     description:
@@ -942,7 +942,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-scooters',
     price: 32900,
     compareAtPrice: null,
-    images: [],
+    images: ['/products/electric_scooter_2.jpg'],
     art: 'scooter',
     shortDescription: 'سكوتر بمقعد ومحرك 800 وات ومدى 60 كم.',
     description:
@@ -976,7 +976,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-scooters',
     price: null,
     compareAtPrice: null,
-    images: [],
+    images: ['/products/electric_scooter_1.jpg', '/products/electric_scooter_2.jpg'],
     art: 'scooter',
     shortDescription: 'سكوتر بمحرك 1200 وات ومدى 70 كم — السعر حسب الشحنة.',
     description:
@@ -1010,7 +1010,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-motorcycles',
     price: null,
     compareAtPrice: null,
-    images: [],
+    images: ['/products/motorcycle_0.jpg'],
     art: 'motorcycle',
     shortDescription: 'موتوسيكل 150 سي سي اقتصادي في البنزين.',
     description:
@@ -1042,7 +1042,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-motorcycles',
     price: 41900,
     compareAtPrice: null,
-    images: [],
+    images: ['/products/motorcycle_2.jpg'],
     art: 'motorcycle',
     shortDescription: 'سكوتر بنزين 125 سي سي أوتوماتيك بمقعد واسع.',
     description:
@@ -1074,7 +1074,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-misc',
     price: 1200,
     compareAtPrice: 1400,
-    images: [],
+    images: ['/products/power_strip_1.jpg'],
     art: 'misc',
     shortDescription: 'شاحن بديل أصلي للسكوترات بتبريد داخلي.',
     description:
@@ -1105,7 +1105,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-misc',
     price: null,
     compareAtPrice: null,
-    images: [],
+    images: ['/products/power_strip_0.jpg'],
     art: 'misc',
     shortDescription: 'بطارية ليثيوم 12 أمبير بضمان سنة — السعر حسب التوفر.',
     description:
@@ -1136,7 +1136,7 @@ export const seedProducts: Product[] = [
     categoryId: 'cat-misc',
     price: 3400,
     compareAtPrice: null,
-    images: [],
+    images: ['/products/power_strip_1.jpg', '/products/power_strip_0.jpg'],
     art: 'misc',
     shortDescription: 'منظم جهد للثلاجات والتكييفات بحماية من التذبذب.',
     description:
@@ -1372,7 +1372,7 @@ export const seedOrders: Order[] = [
 ]
 
 export const seedSettings: StoreSettings = {
-  name: 'أطيطو جروب',
+  name: 'عطيطو جروب',
   latinName: 'ATITO Group',
   tagline: 'For home appliances and motorcycles',
   whatsapp: '01156581025',
@@ -1383,19 +1383,19 @@ export const seedSettings: StoreSettings = {
   instagram: 'https://www.instagram.com/atito_group',
   tiktok: 'https://www.tiktok.com/@atitogroup01',
   workingHours: 'يوميًا من 10 صباحًا حتى 10 مساءً — الجمعة من 2 العصر',
-  deliveryInfo: 'توصيل داخل الإسماعيلية والمحافظات المجاورة. التوصيل مجاني للطلبات فوق 15,000 ج.م.',
+  deliveryInfo: 'توصيل لكل محافظات مصر — مصاريف التوصيل بتتحدد حسب المنطقة.',
   theme: { primary: '#0A7DD6', accent: '#38B6FF' },
 }
 
 export const seedHomeContent: HomeContent = {
-  heroBadge: 'الوكيل المعتمد · ضمان على كل جهاز',
-  heroTitle: 'كل كهرباء البيت',
-  heroHighlight: 'من أول شرارة لآخر مشوار',
+  heroBadge: 'من 2026 · ضمان على كل جهاز',
+  heroTitle: 'خلي كل أجهزة بيتك',
+  heroHighlight: 'عند ATITO Group',
   heroSubtitle:
-    'شاشات وثلاجات وغسالات وتكييفات، ومعدات ورش وسكوترات كهربائية. اختار جهازك، ابعت طلبك على واتساب، وإحنا نوصله لباب البيت.',
+    'شاشات وثلاجات وغسالات وتكييفات، ومعدات ورش وسكوترات كهربائية — كل حاجة لبيتك وورشتك في مكان واحد.',
   heroPrimaryCta: 'اتفرج على المنتجات',
-  heroSecondaryCta: 'اطلب على واتساب',
-  announcement: 'توصيل مجاني داخل الإسماعيلية للطلبات فوق 15,000 ج.م',
+  heroSecondaryCta: 'تواصل معانا على الإنستجرام',
+  announcement: 'توصيل لكل محافظات مصر — كلمنا على واتساب لمعرفة مصاريف التوصيل',
   sections: {
     categories: true,
     featured: true,
@@ -1409,7 +1409,7 @@ export const seedHomeContent: HomeContent = {
     { title: 'تنوع بكل المقاسات', text: 'أكثر من 500 موديل بين أجهزة منزلية ومعدات وسكوترات.', icon: 'grid' },
     { title: 'أسعار تنافسية', text: 'بنشتري بالجملة وبنوصل السعر ليك من غير وسطاء.', icon: 'tag' },
     { title: 'ضمان معتمد', text: 'ضمان الوكيل على كل جهاز، وصيانة بعد البيع.', icon: 'shield' },
-    { title: 'تركيب وتشغيل', text: 'فنيين متخصصين لتركيب التكييفات والشاشات والسخانات.', icon: 'tool' },
+    { title: 'أسعار واضحة', text: 'السعر قدامك على كل منتج، ولو السعر بيتغير بنقوله لك على واتساب.', icon: 'tag' },
     { title: 'طلب في دقيقة', text: 'السلة بتتحول لرسالة واتساب منظمة، وإحنا نكمل معاك.', icon: 'bolt' },
     { title: 'متابعة لحد الباب', text: 'بنبلغك بحالة الطلب من التأكيد لحد التسليم.', icon: 'truck' },
   ],

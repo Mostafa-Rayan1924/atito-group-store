@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import { ChevronDown, Menu, Phone, Search, ShoppingBag } from 'lucide-react'
+import { ChevronDown, Instagram, Menu, Phone, Search, ShoppingBag } from 'lucide-react'
 import { Logo } from '@/components/brand/Logo'
 import { ThemeToggle } from './ThemeToggle'
 import { useCategories, useSettings } from '@/hooks/queries'
@@ -69,7 +69,7 @@ export function Navbar() {
       >
         <div className="container-px flex h-16 items-center justify-between gap-2 lg:h-[72px]">
           <div className="flex items-center gap-1">
-            <Link to="/" aria-label="أطيطو جروب - الرئيسية" className="transition hover:opacity-90">
+            <Link to="/" aria-label="عطيطو جروب - الرئيسية" className="transition hover:opacity-90">
               <Logo />
             </Link>
           </div>
@@ -181,12 +181,12 @@ export function Navbar() {
 
             {settings && (
               <a
-                href={whatsappUrl(settings.whatsapp, `السلام عليكم ${settings.name}، عايز أستفسر عن منتج.`)}
+                href={settings.instagram}
                 target="_blank"
                 rel="noreferrer"
                 className="btn-primary hidden h-10 px-4 text-[13px] lg:inline-flex"
               >
-                <Phone size={15} /> اطلب على واتساب
+                <Instagram size={15} /> تواصل معانا على الإنستجرام
               </a>
             )}
 

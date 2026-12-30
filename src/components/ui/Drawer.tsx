@@ -1,5 +1,5 @@
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
 import { X } from 'lucide-react'
 import { cn } from '@/lib/cn'
 
@@ -21,18 +21,23 @@ export function Drawer({
   footer?: React.ReactNode
 }) {
   const reduce = useReducedMotion()
+  const closeRef = useRef(onClose)
+  closeRef.current = onClose
+  const prevOverflow = useRef('')
 
   useEffect(() => {
     if (!open) return
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') closeRef.current()
+    }
     document.addEventListener('keydown', onKey)
-    const prev = document.body.style.overflow
+    prevOverflow.current = document.body.style.overflow
     document.body.style.overflow = 'hidden'
     return () => {
       document.removeEventListener('keydown', onKey)
-      document.body.style.overflow = prev
+      document.body.style.overflow = prevOverflow.current
     }
-  }, [open, onClose])
+  }, [open])
 
   return (
     <AnimatePresence>

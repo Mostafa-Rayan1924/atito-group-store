@@ -1,9 +1,9 @@
-import { Link } from 'react-router-dom'
-import { ChevronLeft, Phone } from 'lucide-react'
+import { useEffect } from 'react'
+import { Link, useLocation } from 'react-router-dom'
+import { ChevronLeft, Instagram } from 'lucide-react'
 import { Drawer } from '@/components/ui/Drawer'
 import { useUiStore } from '@/stores/ui'
 import { useCategories, useSettings } from '@/hooks/queries'
-import { whatsappUrl } from '@/lib/whatsapp'
 import { ElectricIcon } from '@/components/icons/ElectricIcon'
 
 const LINKS = [
@@ -19,6 +19,12 @@ export function MobileMenu() {
   const setOpen = useUiStore((s) => s.setMenuOpen)
   const { data: categories = [] } = useCategories()
   const { data: settings } = useSettings()
+  const { pathname, search } = useLocation()
+
+  // A route change always closes the menu, however the navigation started.
+  useEffect(() => {
+    setOpen(false)
+  }, [pathname, search, setOpen])
 
   return (
     <Drawer open={open} onClose={() => setOpen(false)} title="القائمة" width="max-w-sm">
@@ -60,12 +66,12 @@ export function MobileMenu() {
       {settings && (
         <div className="space-y-2">
           <a
-            href={whatsappUrl(settings.whatsapp, `السلام عليكم ${settings.name}، عايز أستفسر عن منتج.`)}
+            href={settings.instagram}
             target="_blank"
             rel="noreferrer"
             className="btn-primary h-11 w-full"
           >
-            <Phone size={16} /> اطلب على واتساب
+            <Instagram size={16} /> تواصل معانا على الإنستجرام
           </a>
           <p className="text-center text-xs text-muted">{settings.workingHours}</p>
         </div>

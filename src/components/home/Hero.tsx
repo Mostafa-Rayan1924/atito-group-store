@@ -1,11 +1,10 @@
 import { motion, useReducedMotion } from 'framer-motion'
-import { ArrowLeft, Phone, ShieldCheck, Sparkles, Truck } from 'lucide-react'
+import { ArrowLeft, Instagram, Phone, ShieldCheck, Sparkles, Truck } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { ProductArt } from '@/components/brand/ProductArt'
 import { LogoMark } from '@/components/brand/Logo'
 import { ElectricIcon } from '@/components/icons/ElectricIcon'
 import { useHomeContent, useSettings } from '@/hooks/queries'
-import { whatsappUrl } from '@/lib/whatsapp'
 
 function CircuitBackdrop() {
   return (
@@ -167,13 +166,8 @@ export function Hero() {
               <ArrowLeft size={17} className="transition-transform group-hover:-translate-x-1" />
             </Link>
             {settings && (
-              <a
-                href={whatsappUrl(settings.whatsapp, `السلام عليكم ${settings.name}، عايز أستفسر عن منتج.`)}
-                target="_blank"
-                rel="noreferrer"
-                className="btn-ghost h-12 px-5 text-[14px]"
-              >
-                <Phone size={16} className="text-emerald-400" />
+              <a href={settings.instagram} target="_blank" rel="noreferrer" className="btn-ghost h-12 px-5 text-[14px]">
+                <Instagram size={16} className="text-brand-bright" />
                 {content.heroSecondaryCta}
               </a>
             )}

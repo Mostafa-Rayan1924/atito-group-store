@@ -1,13 +1,12 @@
 import { useState } from 'react'
 import { Link, NavLink, Navigate, Outlet, useLocation } from 'react-router-dom'
 import {
-  BarChart3,
   FolderTree,
   LayoutDashboard,
   LogOut,
   Menu,
   Package,
-  ReceiptText,
+  QrCode,
   Settings,
   Store,
   Tag,
@@ -24,10 +23,9 @@ const LINKS = [
   { to: '/dashboard', label: 'نظرة عامة', icon: LayoutDashboard, end: true },
   { to: '/dashboard/products', label: 'المنتجات', icon: Package },
   { to: '/dashboard/categories', label: 'الأقسام', icon: FolderTree },
-  { to: '/dashboard/orders', label: 'الطلبات', icon: ReceiptText },
   { to: '/dashboard/offers', label: 'العروض', icon: Tag },
   { to: '/dashboard/content', label: 'محتوى الصفحة', icon: FileEdit },
-  { to: '/dashboard/analytics', label: 'الإحصائيات', icon: BarChart3 },
+  { to: '/dashboard/qr', label: 'كود QR', icon: QrCode },
   { to: '/dashboard/settings', label: 'إعدادات المحل', icon: Settings },
 ]
 

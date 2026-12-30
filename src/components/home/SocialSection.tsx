@@ -1,7 +1,6 @@
 import { Facebook, Instagram, MapPin, MessageCircle, Music2 } from 'lucide-react'
 import { useSettings } from '@/hooks/queries'
 import { Reveal } from '@/components/ui/Reveal'
-import { whatsappUrl } from '@/lib/whatsapp'
 import { ElectricIcon } from '@/components/icons/ElectricIcon'
 
 export function SocialSection() {
@@ -29,18 +28,12 @@ export function SocialSection() {
                 تابعنا وشوف كل جديد قبل ما ينزل المخزن
               </h2>
               <p className="mt-2 max-w-lg text-sm leading-relaxed text-muted">
-                بننزل فيديوهات تشغيل، مقارنات أسعار، وعروض محدودة على صفحتنا. ولو محتاج تسأل عن منتج، واتساب أسرع طريق.
+                بننزل فيديوهات تشغيل، مقارنات أسعار، وعروض محدودة على صفحتنا. ولو محتاج تسأل عن منتج، ابعتلنا رسالة على الإنستجرام.
               </p>
               <div className="mt-5 flex flex-wrap gap-2">
-                <a
-                  href={whatsappUrl(settings.whatsapp, `السلام عليكم ${settings.name}، عايز أستفسر عن منتج.`)}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn-primary h-11 px-5 text-[13px]"
-                >
-                  <MessageCircle size={16} /> واتساب المحل
-                </a>
-                <a href={settings.mapsUrl} target="_blank" rel="noreferrer" className="btn-ghost h-11 px-5 text-[13px]">
+                <a href={settings.instagram} target="_blank" rel="noreferrer" className="btn-primary h-11 px-5 text-[13px]">
+                  <Instagram size={16} /> تواصل معانا على الإنستجرام
+                </a>                <a href={settings.mapsUrl} target="_blank" rel="noreferrer" className="btn-ghost h-11 px-5 text-[13px]">
                   <MapPin size={16} /> موقع المحل
                 </a>
               </div>

@@ -6,7 +6,7 @@ import { seedCategories, seedHomeContent, seedOffers, seedOrders, seedProducts, 
  * the dashboard read the same source. Swapping to a real backend only means
  * replacing the service implementations in src/services/*.service.ts.
  */
-const DB_VERSION = 2
+const DB_VERSION = 3
 const VERSION_KEY = 'atito-db-version'
 
 const KEYS = {
@@ -43,6 +43,7 @@ function write<T>(key: Key, value: T): T {
  * Bumped when the seeded defaults change, so a browser that already has data
  * picks the new defaults up instead of keeping stale ones forever.
  * v2: the orders WhatsApp line moved from 01022074780 to 01156581025.
+ * v3: brand spelling عطيطو جروب, new hero copy and CTA, no free-delivery claim.
  */
 function migrate() {
   let stored = 0
@@ -58,6 +59,11 @@ function migrate() {
     if (settings.whatsapp === '01022074780') {
       write('settings', { ...settings, whatsapp: seedSettings.whatsapp })
     }
+  }
+
+  if (stored < 3) {
+    write('settings', seedSettings)
+    write('content', seedHomeContent)
   }
 
   try {

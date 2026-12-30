@@ -9,8 +9,8 @@ import { Reveal } from '@/components/ui/Reveal'
 export default function AboutPage() {
   const { data: settings } = useSettings()
   useSeo({
-    title: 'من نحن | أطيطو جروب',
-    description: 'أطيطو جروب — محل أجهزة كهربائية ومنزلية ومعدات وسكوترات في الإسماعيلية، بضمان وخدمة توصيل وتركيب.',
+    title: 'من نحن | عطيطو جروب',
+    description: 'عطيطو جروب — محل أجهزة كهربائية ومنزلية ومعدات وسكوترات في الإسماعيلية، بضمان وخدمة توصيل وتركيب.',
   })
 
   return (
@@ -55,7 +55,7 @@ export default function AboutPage() {
       <div className="mt-12 grid gap-3 sm:grid-cols-3">
         {[
           { icon: 'shield' as const, t: 'ضمان مكتوب', d: 'كل جهاز بيجي بضمان الوكيل أو ضمان المحل حسب المنتج.' },
-          { icon: 'truck' as const, t: 'توصيل وتركيب', d: 'توصيل للمحافظات، وتركيب التكييفات والشاشات بفنيين.' },
+          { icon: 'truck' as const, t: 'توصيل لكل المحافظات', d: 'بنوصل لكل محافظات مصر، ومصاريف التوصيل بتتحدد حسب المنطقة.' },
           { icon: 'headset' as const, t: 'متابعة بعد البيع', d: 'أي مشكلة بعد الشراء بتتحل معانا على واتساب.' },
         ].map((f) => (
           <div key={f.t} className="group rounded-2xl border border-line bg-elevated p-5 transition hover:border-brand/60">

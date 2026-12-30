@@ -17,11 +17,10 @@ const OverviewPage = lazy(() => import('@/pages/dashboard/OverviewPage'))
 const ProductsPage = lazy(() => import('@/pages/dashboard/ProductsPage'))
 const ProductFormPage = lazy(() => import('@/pages/dashboard/ProductFormPage'))
 const CategoriesPage = lazy(() => import('@/pages/dashboard/CategoriesPage'))
-const OrdersPage = lazy(() => import('@/pages/dashboard/OrdersPage'))
 const OffersDashPage = lazy(() => import('@/pages/dashboard/OffersPage'))
 const SettingsPage = lazy(() => import('@/pages/dashboard/SettingsPage'))
 const ContentPage = lazy(() => import('@/pages/dashboard/ContentPage'))
-const AnalyticsPage = lazy(() => import('@/pages/dashboard/AnalyticsPage'))
+const QrPage = lazy(() => import('@/pages/dashboard/QrPage'))
 
 function PageLoader() {
   return (
@@ -69,10 +68,9 @@ export default function App() {
             <Route path="products/new" element={<ProductFormPage />} />
             <Route path="products/:id" element={<ProductFormPage />} />
             <Route path="categories" element={<CategoriesPage />} />
-            <Route path="orders" element={<OrdersPage />} />
             <Route path="offers" element={<OffersDashPage />} />
             <Route path="content" element={<ContentPage />} />
-            <Route path="analytics" element={<AnalyticsPage />} />
+            <Route path="qr" element={<QrPage />} />
             <Route path="settings" element={<SettingsPage />} />
           </Route>
         </Routes>
