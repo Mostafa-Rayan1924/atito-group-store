@@ -17,7 +17,7 @@ export function Footer() {
           <div>
             <Logo />
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted">
-              {settings.name} — أجهزة كهربائية ومنزلية، معدات ورش، وسكوترات. بنوفر لك كل اللي بيتحتاجه بيتك أو ورشتك بضمان
+              {settings.name} — أجهزة كهربائية ومنزلية، وسكوترات كهربائية. بنوفر لك كل اللي بيتحتاجه بيتك بضمان
               وتوصيل.
             </p>
             <div className="mt-4 flex gap-2">

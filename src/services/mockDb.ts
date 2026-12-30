@@ -6,7 +6,7 @@ import { seedCategories, seedHomeContent, seedOffers, seedOrders, seedProducts, 
  * the dashboard read the same source. Swapping to a real backend only means
  * replacing the service implementations in src/services/*.service.ts.
  */
-const DB_VERSION = 5
+const DB_VERSION = 6
 const VERSION_KEY = 'atito-db-version'
 
 const KEYS = {
@@ -65,6 +65,15 @@ function migrate() {
 
   if (stored < 3) {
     // Round 2 reseeded products with real photos, so the catalogue is replaced too.
+    write('products', seedProducts)
+    write('categories', seedCategories)
+    write('offers', seedOffers)
+    write('settings', seedSettings)
+    write('content', seedHomeContent)
+  }
+
+  if (stored < 6) {
+    // Round 3: workshop category renamed, hero copy and metadata updated.
     write('products', seedProducts)
     write('categories', seedCategories)
     write('offers', seedOffers)

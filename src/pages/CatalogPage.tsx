@@ -51,8 +51,8 @@ export default function CatalogPage() {
   const { data: products = [], isLoading } = useProducts(filters)
 
   useSeo({
-    title: 'كل المنتجات | أطيطو جروب',
-    description: 'اتفرج على كل منتجات أطيطو جروب: شاشات، ثلاجات، غسالات، تكييفات، أدوات كهربائية، مكن وسكوترات.',
+    title: 'كل المنتجات | عطيطو جروب',
+    description: 'اتفرج على كل منتجات عطيطو جروب: شاشات، ثلاجات، غسالات، تكييفات، أدوات كهربائية وسكوترات كهربائية.',
   })
 
   const activeChips = [

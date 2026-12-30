@@ -29,8 +29,8 @@ export function CategoriesSection() {
     <section className="container-px py-14 sm:py-16">
       <SectionHeading
         eyebrow="تسوق حسب القسم"
-        title="كل حاجة لبيتك وورشتك، مقسمة ومظبوطة"
-        description="من الشاشات والثلاجات لحد مكن الورش والسكوترات — اختار القسم ووصل للمنتج اللي محتاجه بسرعة."
+        title="كل حاجة لبيتك، مقسمة ومظبوطة"
+        description="من الشاشات والثلاجات لحد السكوترات الكهربائية — اختار القسم ووصل للمنتج اللي محتاجه بسرعة."
         action={
           <Link to="/products" className="btn-ghost h-10 px-4 text-[13px]">
             كل الأقسام <ArrowLeft size={15} />

@@ -42,7 +42,7 @@ export default function QrPage() {
           <div className="rounded-2xl border border-dashed border-line bg-canvas p-6 text-center">
             <Logo className="justify-center" />
             <p className="mt-3 text-[13px] font-bold text-ink">امسح الكود وشوف كل الأجهزة</p>
-            <p className="mt-1 text-[11.5px] text-muted">{settings?.tagline ?? 'أجهزة البيت والورشة في مكان واحد'}</p>
+            <p className="mt-1 text-[11.5px] text-muted">{settings?.tagline ?? 'أجهزة البيت في مكان واحد'}</p>
             <div className="mt-4 flex justify-center">
               <img src="/qr-site.png" alt="QR كود الموقع" className="h-32 w-32 rounded-xl bg-white p-2" />
             </div>
