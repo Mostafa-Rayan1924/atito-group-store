@@ -64,21 +64,30 @@ function HeroCard({
       className={className}
     >
       <div className={reduce ? '' : 'animate-float'} style={{ animationDelay: `${floatDelay}s` }}>
-        <figure className="relative rounded-2xl bg-gradient-to-br from-brand-bright/80 via-brand/30 to-brand-bright/10 p-[1.5px] shadow-[0_0_0_1px_rgba(56,182,255,.14),0_26px_70px_-30px_var(--glow)]">
-          <div className="relative overflow-hidden rounded-[15px] bg-[#03070d]">
-            <img
-              src={src}
-              alt={alt}
-              loading="lazy"
-              className="aspect-[4/3] w-full scale-[1.02] object-cover transition-transform duration-700 hover:scale-105"
-            />
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#02070e]/90 via-[#02070e]/15 to-[#02070e]/10" />
-            <div className="pointer-events-none absolute inset-0 rounded-[15px] ring-1 ring-inset ring-white/10" />
-            <span className="absolute bottom-2 right-2 rounded-full border border-white/15 bg-[#02070e]/70 px-2 py-0.5 text-[8.5px] font-bold leading-tight text-white/85 backdrop-blur">
-              {label}
-            </span>
-          </div>
-        </figure>
+        <div className="relative">
+          <span
+            aria-hidden="true"
+            className="pointer-events-none absolute -inset-4 rounded-[26px] opacity-90 blur-xl"
+            style={{ background: 'radial-gradient(circle at 50% 50%, var(--glow), transparent 72%)' }}
+          />
+          <figure className="relative rounded-[18px] bg-[linear-gradient(140deg,#9fe4ff_0%,#38b6ff_28%,#1f6fd6_58%,#9fe4ff_100%)] p-[2px] shadow-[0_0_26px_-2px_rgba(56,182,255,.6),0_22px_60px_-26px_var(--glow)]">
+            <div className="relative overflow-hidden rounded-[16px] bg-[#03070d]">
+              <img
+                src={src}
+                alt={alt}
+                loading="lazy"
+                className="aspect-[4/3] w-full scale-[1.02] object-cover transition-transform duration-700 hover:scale-[1.08]"
+              />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#02070e]/85 via-[#02070e]/10 to-transparent" />
+              <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(135deg,rgba(56,182,255,.28),transparent_45%,rgba(56,182,255,.22))] mix-blend-soft-light" />
+              <div className="pointer-events-none absolute inset-0 rounded-[16px] ring-1 ring-inset ring-white/25" />
+              <div className="pointer-events-none absolute inset-x-5 top-0 h-px bg-gradient-to-r from-transparent via-white/85 to-transparent" />
+              <span className="absolute bottom-2 right-2 rounded-full border border-brand-bright/40 bg-[#02070e]/75 px-2 py-0.5 text-[8.5px] font-bold leading-tight text-white/90 shadow-[0_0_12px_-2px_rgba(56,182,255,.7)] backdrop-blur">
+                {label}
+              </span>
+            </div>
+          </figure>
+        </div>
       </div>
     </motion.div>
   )
@@ -108,7 +117,7 @@ function PowerCore() {
         delay={0.5}
         floatDelay={0}
         className="absolute -right-1 top-0 w-[43%]"
-        src="/products/tv-cabinet.jpg"
+        src="/products/hero-tv.jpg"
         alt="شاشة سمارت 4K"
         label="شاشات"
       />
@@ -117,7 +126,7 @@ function PowerCore() {
         delay={0.68}
         floatDelay={1.2}
         className="absolute -left-1 top-[34%] w-[44%]"
-        src="/products/scooter-road.jpg"
+        src="/products/hero-scooter.jpg"
         alt="سكوتر كهربائي"
         label="سكوترات"
       />
@@ -126,7 +135,7 @@ function PowerCore() {
         delay={0.85}
         floatDelay={2.4}
         className="absolute bottom-0 right-[18%] w-[36%]"
-        src="/products/fridge-kitchen.jpg"
+        src="/products/hero-fridge.jpg"
         alt="ثلاجة إنفرتر"
         label="ثلاجات"
         scaleIn
