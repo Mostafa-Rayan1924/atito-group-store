@@ -1,4 +1,4 @@
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+import { motion, useReducedMotion } from 'framer-motion'
 import { X } from 'lucide-react'
 import { useEffect } from 'react'
 
@@ -24,8 +24,7 @@ export function Modal({
   }, [open, onClose])
 
   return (
-    <AnimatePresence>
-      {open && (
+    open ? (
         <div className="fixed inset-0 z-[90] flex items-end justify-center p-0 sm:items-center sm:p-6" role="dialog" aria-modal="true">
           <motion.div
             className="absolute inset-0 bg-black/65 backdrop-blur-sm"
@@ -56,7 +55,6 @@ export function Modal({
             {children}
           </motion.div>
         </div>
-      )}
-    </AnimatePresence>
+      ) : null
   )
 }

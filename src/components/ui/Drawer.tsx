@@ -1,4 +1,4 @@
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+import { motion, useReducedMotion } from 'framer-motion'
 import { useEffect, useRef } from 'react'
 import { X } from 'lucide-react'
 import { cn } from '@/lib/cn'
@@ -40,8 +40,7 @@ export function Drawer({
   }, [open])
 
   return (
-    <AnimatePresence>
-      {open && (
+    open ? (
         <div className="fixed inset-0 z-[80]" role="dialog" aria-modal="true">
           <motion.div
             className="absolute inset-0 bg-black/60 backdrop-blur-sm"
@@ -75,7 +74,6 @@ export function Drawer({
             {footer && <div className="border-t border-line px-5 py-4">{footer}</div>}
           </motion.aside>
         </div>
-      )}
-    </AnimatePresence>
+      ) : null
   )
 }
