@@ -69,13 +69,13 @@ function HeroCard({
         <div className="relative">
           <span
             aria-hidden="true"
-            className="pointer-events-none absolute -inset-4 rounded-[26px] opacity-90 blur-xl"
-            style={{ background: 'radial-gradient(circle at 50% 50%, var(--glow), transparent 72%)' }}
+            className="pointer-events-none absolute -inset-2 rounded-[22px] opacity-35 blur-lg"
+            style={{ background: 'radial-gradient(circle at 50% 50%, var(--glow), transparent 62%)' }}
           />
-          <figure className="relative overflow-hidden rounded-[18px] bg-[#08192b] ring-1 ring-inset ring-brand-bright/25 shadow-[0_0_26px_-2px_rgba(56,182,255,.55),0_22px_60px_-26px_var(--glow)]">
+          <figure className="relative overflow-hidden rounded-[18px] bg-[#08192b] ring-1 ring-inset ring-brand-bright/30 shadow-[0_0_10px_-4px_rgba(56,182,255,.32),0_18px_44px_-32px_var(--glow)]">
             <span
               aria-hidden="true"
-              className="hero-ring pointer-events-none absolute left-1/2 top-1/2 aspect-square w-[230%] -translate-x-1/2 -translate-y-1/2 opacity-80 blur-[5px]"
+              className="hero-ring pointer-events-none absolute left-1/2 top-1/2 aspect-square w-[230%] -translate-x-1/2 -translate-y-1/2 opacity-35 blur-[3px]"
               style={{ animationDelay: `${ringDelay}s` }}
             />
             <span
@@ -94,7 +94,7 @@ function HeroCard({
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#02070e]/80 via-[#02070e]/5 to-transparent" />
               <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(135deg,rgba(56,182,255,.22),transparent_45%,rgba(56,182,255,.18))] mix-blend-soft-light" />
               <div className="pointer-events-none absolute inset-0 rounded-[16px] ring-1 ring-inset ring-white/20" />
-              <span className="absolute bottom-2 right-2 rounded-full border border-brand-bright/40 bg-[#02070e]/75 px-2 py-0.5 text-[8.5px] font-bold leading-tight text-white/90 shadow-[0_0_12px_-2px_rgba(56,182,255,.7)] backdrop-blur">
+              <span className="absolute bottom-2 right-2 rounded-full border border-brand-bright/40 bg-[#02070e]/75 px-2 py-0.5 text-[8.5px] font-bold leading-tight text-white/90 shadow-[0_0_8px_-3px_rgba(56,182,255,.45)] backdrop-blur">
                 {label}
               </span>
             </div>
@@ -188,7 +188,7 @@ export function Hero() {
     <section className="relative overflow-hidden">
       <div className="absolute inset-0 tech-grid opacity-60" />
       <div className="absolute inset-0" style={{ background: 'var(--hero-veil)' }} />
-      <div className="absolute -left-40 top-1/4 h-[420px] w-[420px] rounded-full bg-brand/20 blur-[120px]" />
+      <div className="absolute -left-40 top-1/4 h-[420px] w-[420px] rounded-full bg-brand/10 blur-[110px]" />
       <CircuitBackdrop />
 
       <div className="container-px relative grid items-center gap-10 pb-14 pt-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-6 lg:pb-20 lg:pt-16">
