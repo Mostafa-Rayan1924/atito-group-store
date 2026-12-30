@@ -1,7 +1,6 @@
 import { motion, useReducedMotion } from 'framer-motion'
 import { ArrowLeft, Instagram, Phone, ShieldCheck, Sparkles, Truck } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { ProductArt } from '@/components/brand/ProductArt'
 import { LogoMark } from '@/components/brand/Logo'
 import { ElectricIcon } from '@/components/icons/ElectricIcon'
 import { useHomeContent, useSettings } from '@/hooks/queries'
@@ -39,6 +38,52 @@ function CircuitBackdrop() {
   )
 }
 
+function HeroCard({
+  src,
+  alt,
+  label,
+  delay,
+  floatDelay = 0,
+  className,
+  scaleIn = false,
+}: {
+  src: string
+  alt: string
+  label: string
+  delay: number
+  floatDelay?: number
+  className?: string
+  scaleIn?: boolean
+}) {
+  const reduce = useReducedMotion()
+  return (
+    <motion.div
+      initial={scaleIn ? { opacity: 0, scale: 0.9 } : { opacity: 0, y: 24 }}
+      animate={scaleIn ? { opacity: 1, scale: 1 } : { opacity: 1, y: 0 }}
+      transition={{ delay, duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+      className={className}
+    >
+      <div className={reduce ? '' : 'animate-float'} style={{ animationDelay: `${floatDelay}s` }}>
+        <figure className="relative rounded-2xl bg-gradient-to-br from-brand-bright/70 via-brand/25 to-transparent p-[1.5px] shadow-[0_22px_60px_-26px_var(--glow)]">
+          <div className="relative overflow-hidden rounded-[15px] bg-[#03070d]">
+            <img
+              src={src}
+              alt={alt}
+              loading="lazy"
+              className="aspect-[4/3] w-full scale-[1.02] object-cover transition-transform duration-700 hover:scale-105"
+            />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#02070e]/90 via-[#02070e]/15 to-[#02070e]/10" />
+            <div className="pointer-events-none absolute inset-0 rounded-[15px] ring-1 ring-inset ring-white/10" />
+            <span className="absolute bottom-2 right-2 rounded-full border border-white/15 bg-[#02070e]/70 px-2 py-0.5 text-[8.5px] font-bold leading-tight text-white/85 backdrop-blur">
+              {label}
+            </span>
+          </div>
+        </figure>
+      </div>
+    </motion.div>
+  )
+}
+
 function PowerCore() {
   const reduce = useReducedMotion()
   return (
@@ -59,44 +104,33 @@ function PowerCore() {
         <span className="absolute bottom-[16%] right-[12%] h-2 w-2 rounded-full bg-accent shadow-[0_0_14px_var(--accent)]" />
       </div>
 
-      <motion.div
-        initial={{ opacity: 0, y: 24 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.5, duration: 0.8 }}
-        className="absolute -right-1 top-0 w-[43%] overflow-hidden rounded-2xl border border-line bg-elevated/90 shadow-2xl backdrop-blur"
-      >
-        <div className="relative aspect-[4/3] overflow-hidden bg-canvas">
-          <ProductArt kind="tv" />
-          <span className="absolute right-2 top-2 rounded-full bg-canvas/75 px-2 py-0.5 text-[8.5px] font-bold leading-tight text-muted backdrop-blur">
-            شاشات
-          </span>
-        </div>
-      </motion.div>
+      <HeroCard
+        delay={0.5}
+        floatDelay={0}
+        className="absolute -right-1 top-0 w-[43%]"
+        src="/products/tv-smart.jpg"
+        alt="شاشة سمارت 4K"
+        label="شاشات"
+      />
 
-      <motion.div
-        initial={{ opacity: 0, y: 24 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.68, duration: 0.8 }}
-        className="absolute -left-1 top-[34%] w-[44%] overflow-hidden rounded-2xl border border-line bg-elevated/90 shadow-2xl backdrop-blur"
-      >
-        <div className="relative aspect-[4/3] overflow-hidden bg-canvas">
-          <ProductArt kind="scooter" />
-          <span className="absolute right-2 top-2 rounded-full bg-canvas/75 px-2 py-0.5 text-[8.5px] font-bold leading-tight text-muted backdrop-blur">
-            سكوترات
-          </span>
-        </div>
-      </motion.div>
+      <HeroCard
+        delay={0.68}
+        floatDelay={1.2}
+        className="absolute -left-1 top-[34%] w-[44%]"
+        src="/products/scooter-orange.jpg"
+        alt="سكوتر كهربائي"
+        label="سكوترات"
+      />
 
-      <motion.div
-        initial={{ opacity: 0, scale: 0.9 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ delay: 0.85, duration: 0.7 }}
-        className="absolute bottom-0 right-[18%] w-[36%] overflow-hidden rounded-2xl border border-line bg-elevated/90 shadow-2xl backdrop-blur"
-      >
-        <div className="aspect-[4/3] overflow-hidden bg-canvas">
-          <ProductArt kind="fridge" />
-        </div>
-      </motion.div>
+      <HeroCard
+        delay={0.85}
+        floatDelay={2.4}
+        className="absolute bottom-0 right-[18%] w-[36%]"
+        src="/products/fridge-kitchen.jpg"
+        alt="ثلاجة إنفرتر"
+        label="ثلاجات"
+        scaleIn
+      />
 
       <motion.div
         initial={{ opacity: 0, x: -14 }}

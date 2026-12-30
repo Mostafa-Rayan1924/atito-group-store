@@ -25,7 +25,7 @@
         try {
           var t = localStorage.getItem('atito-theme');
           var mode = t ? JSON.parse(t).state.mode : null;
-          if (!mode) mode = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          if (!mode) mode = 'dark';
           var root = document.documentElement;
           root.classList.toggle('dark', mode === 'dark');
           root.classList.toggle('light', mode === 'light');

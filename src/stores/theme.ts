@@ -19,8 +19,8 @@ const applyMode = (mode: Mode) => {
   if (meta) meta.setAttribute('content', mode === 'dark' ? '#050C14' : '#F4F7FB')
 }
 
-const initialMode: Mode =
-  typeof window !== 'undefined' && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+// The store always opens dark; a visitor's switch to light is kept in storage.
+const initialMode: Mode = 'dark'
 
 export const useThemeStore = create<ThemeState>()(
   persist(
