@@ -348,17 +348,17 @@
 .hero-ring {
   background: conic-gradient(
     from 0deg,
-    transparent 0deg 38deg,
-    rgba(56, 182, 255, 0.18) 62deg,
-    rgba(56, 182, 255, 0.9) 94deg,
-    #c2efff 106deg,
-    rgba(56, 182, 255, 0.9) 118deg,
-    rgba(56, 182, 255, 0.18) 148deg,
-    transparent 172deg 216deg,
-    rgba(56, 182, 255, 0.14) 240deg,
-    rgba(56, 182, 255, 0.55) 266deg,
-    rgba(56, 182, 255, 0.14) 288deg,
-    transparent 314deg 360deg
+    transparent 0deg 30deg,
+    rgba(56, 182, 255, 0.28) 58deg,
+    #38b6ff 86deg,
+    #eaf9ff 100deg,
+    #38b6ff 114deg,
+    rgba(56, 182, 255, 0.28) 142deg,
+    transparent 170deg 214deg,
+    rgba(56, 182, 255, 0.2) 238deg,
+    rgba(56, 182, 255, 0.75) 262deg,
+    rgba(56, 182, 255, 0.2) 286deg,
+    transparent 312deg 360deg
   );
   animation: hero-ring-sweep 7.5s linear infinite;
   will-change: rotate;

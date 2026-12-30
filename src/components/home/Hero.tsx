@@ -72,7 +72,12 @@ function HeroCard({
             className="pointer-events-none absolute -inset-4 rounded-[26px] opacity-90 blur-xl"
             style={{ background: 'radial-gradient(circle at 50% 50%, var(--glow), transparent 72%)' }}
           />
-          <figure className="relative overflow-hidden rounded-[18px] bg-[#08192b] shadow-[0_0_26px_-2px_rgba(56,182,255,.55),0_22px_60px_-26px_var(--glow)]">
+          <figure className="relative overflow-hidden rounded-[18px] bg-[#08192b] ring-1 ring-inset ring-brand-bright/25 shadow-[0_0_26px_-2px_rgba(56,182,255,.55),0_22px_60px_-26px_var(--glow)]">
+            <span
+              aria-hidden="true"
+              className="hero-ring pointer-events-none absolute left-1/2 top-1/2 aspect-square w-[230%] -translate-x-1/2 -translate-y-1/2 opacity-80 blur-[5px]"
+              style={{ animationDelay: `${ringDelay}s` }}
+            />
             <span
               aria-hidden="true"
               className="hero-ring pointer-events-none absolute left-1/2 top-1/2 aspect-square w-[230%] -translate-x-1/2 -translate-y-1/2"
@@ -85,7 +90,8 @@ function HeroCard({
                 loading="lazy"
                 className="aspect-[4/3] w-full scale-[1.02] object-cover transition-transform duration-700 hover:scale-[1.08]"
               />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#02070e]/85 via-[#02070e]/10 to-transparent" />
+              <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_45%,transparent_35%,rgba(2,7,14,.55)_100%)]" />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#02070e]/80 via-[#02070e]/5 to-transparent" />
               <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(135deg,rgba(56,182,255,.22),transparent_45%,rgba(56,182,255,.18))] mix-blend-soft-light" />
               <div className="pointer-events-none absolute inset-0 rounded-[16px] ring-1 ring-inset ring-white/20" />
               <span className="absolute bottom-2 right-2 rounded-full border border-brand-bright/40 bg-[#02070e]/75 px-2 py-0.5 text-[8.5px] font-bold leading-tight text-white/90 shadow-[0_0_12px_-2px_rgba(56,182,255,.7)] backdrop-blur">
