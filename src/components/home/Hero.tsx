@@ -64,7 +64,7 @@ function HeroCard({
       className={className}
     >
       <div className={reduce ? '' : 'animate-float'} style={{ animationDelay: `${floatDelay}s` }}>
-        <figure className="relative rounded-2xl bg-gradient-to-br from-brand-bright/70 via-brand/25 to-transparent p-[1.5px] shadow-[0_22px_60px_-26px_var(--glow)]">
+        <figure className="relative rounded-2xl bg-gradient-to-br from-brand-bright/80 via-brand/30 to-brand-bright/10 p-[1.5px] shadow-[0_0_0_1px_rgba(56,182,255,.14),0_26px_70px_-30px_var(--glow)]">
           <div className="relative overflow-hidden rounded-[15px] bg-[#03070d]">
             <img
               src={src}
@@ -108,7 +108,7 @@ function PowerCore() {
         delay={0.5}
         floatDelay={0}
         className="absolute -right-1 top-0 w-[43%]"
-        src="/products/tv-smart.jpg"
+        src="/products/tv-cabinet.jpg"
         alt="شاشة سمارت 4K"
         label="شاشات"
       />
