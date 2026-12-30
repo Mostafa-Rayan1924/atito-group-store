@@ -17,19 +17,13 @@ export default function AboutPage() {
     <div className="container-px py-10">
       <div className="grid items-center gap-10 lg:grid-cols-2">
         <div>
-          <span className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3 py-1 text-[11px] font-bold text-muted">
-            <Sparkles size={13} className="text-brand-bright" /> من 2015 للسوق
-          </span>
-          <h1 className="mt-4 text-balance text-3xl font-black leading-tight text-ink sm:text-4xl">
-            بنجهّز البيت والورشة بكل اللي بيحتاجوه
-          </h1>
+          <h1 className="text-balance text-3xl font-black leading-tight text-ink sm:text-4xl">في السوق من 2026</h1>
+          <p className="mt-3 text-lg font-bold text-ink/85">بنوفرلك كل اللي بتحتاجه</p>
           <p className="mt-4 text-sm leading-loose text-muted">
-            {settings?.name} بدأ كمعرض صغير للأجهزة المنزلية، وكبر مع الوقت ليكون مكان واحد لكل احتياجات البيت: شاشات،
-            ثلاجات، غسالات، تكييفات، أدوات كهربائية، مكن ورش، وسكوترات كهربائية.
+            عطيطو جروب بدأ كمعرض صغير للأجهزة المنزلية، وكبر مع الوقت ليكون مكان واحد لكل احتياجات البيت: شاشات، ثلاجات، غسالات، تكييفات، أدوات كهربائية، مكن ورش، وسكوترات كهربائية.
           </p>
           <p className="mt-3 text-sm leading-loose text-muted">
-            بنشتغل على إن العميل يعرف بالظبط بيشتري إيه: مواصفات واضحة، ضمان مكتوب، وسعر صريح. ولو منتج سعره بيتغير
-            باستمرار (زي السكوترات والمكن) بنقولك السعر النهاردة على واتساب قبل ما تحجز.
+            بنشتغل على إن العميل يعرف بالظبط بيشتري إيه: مواصفات واضحة، ضمان مكتوب، وسعر صريح. ولو منتج سعره بيتغير باستمرار (زي السكوترات والمكن) بنقولك السعر النهاردة على واتساب قبل ما تحجز.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link to="/products" className="btn-primary h-11 px-5 text-[13.5px]">
