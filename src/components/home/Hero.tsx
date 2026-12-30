@@ -117,7 +117,7 @@ function PowerCore() {
         delay={0.68}
         floatDelay={1.2}
         className="absolute -left-1 top-[34%] w-[44%]"
-        src="/products/scooter-orange.jpg"
+        src="/products/hero-scooter.jpg"
         alt="سكوتر كهربائي"
         label="سكوترات"
       />
